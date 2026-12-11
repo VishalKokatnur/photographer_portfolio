@@ -58,16 +58,17 @@ export const site = {
 };
 
 // Put your images in /public/photos and list them here.
+
 export const photos = [
-  { src: "/photos/01.jpg", title: "Golden Hour Vows", category: "Wedding" },
-  { src: "/photos/02.jpg", title: "Quiet Moments", category: "Portrait" },
-  { src: "/photos/03.jpg", title: "Dance Floor Energy", category: "Events" },
-  { src: "/photos/04.jpg", title: "The First Look", category: "Wedding" },
-  { src: "/photos/05.jpg", title: "City Light", category: "Portrait" },
-  { src: "/photos/06.jpg", title: "Studio Story", category: "Commercial" },
-  { src: "/photos/07.jpg", title: "Candid Laughter", category: "Events" },
-  { src: "/photos/08.jpg", title: "Product Still", category: "Commercial" },
-  { src: "/photos/09.jpg", title: "Bride & Blooms", category: "Wedding" },
+  { src: "/photos/01.jpeg", title: "Golden Hour Vows", category: "Wedding" },
+  { src: "/photos/02.jpeg", title: "Quiet Moments", category: "Portrait" },
+  { src: "/photos/03.jpeg", title: "Dance Floor Energy", category: "Events" },
+  { src: "/photos/04.jpeg", title: "The First Look", category: "Wedding" },
+  { src: "/photos/05.jpeg", title: "City Light", category: "Portrait" },
+  { src: "/photos/06.jpeg", title: "Studio Story", category: "Commercial" },
+  { src: "/photos/07.jpeg", title: "Candid Laughter", category: "Events" },
+  { src: "/photos/08.jpeg", title: "Product Still", category: "Commercial" },
+  { src: "/photos/09.jpeg", title: "Bride & Blooms", category: "Wedding" },
 ];
 
 export const heroImage = "/photos/hero.png";
