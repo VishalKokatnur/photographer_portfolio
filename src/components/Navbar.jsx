@@ -111,7 +111,7 @@
 
 import { useState, useEffect } from "react";
 import { site } from "../data";
-
+import ThemeToggle from "./ThemeToggle";
 const navLinks = [
   { name: "Home", id: "home" },
   { name: "About", id: "about" },
@@ -190,7 +190,10 @@ const Navbar = () => {
         </nav>
 
         {/* CTA + MOBILE TOGGLE */}
+                {/* CTA + MOBILE TOGGLE */}
         <div className="flex items-center gap-3">
+          <ThemeToggle />
+
           <a href="#contact" className="btn btn-solid hidden px-6! py-2.5! md:inline-flex">
             Book a Shoot
           </a>
