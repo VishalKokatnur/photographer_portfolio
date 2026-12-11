@@ -1,4 +1,4 @@
-@import "tailwindcss";
+/* @import "tailwindcss";
 
 @theme {
   --animate-float: float 6s ease-in-out infinite;
@@ -34,4 +34,178 @@ body {
   80% { transform: translateY(0); opacity: 1; }
   90% { transform: translateY(-15px); opacity: 1; }
   100% { transform: translateY(0); opacity: 1; }
+} */
+
+@import "tailwindcss";
+
+/* =====================================================
+   PHOTOGRAPHER PORTFOLIO — "CAFÈVO" EDITORIAL THEME
+   Warm cream · espresso ink · hairline borders
+   Cormorant Garamond + Plus Jakarta Sans
+===================================================== */
+
+@theme {
+  --color-cream: #f5f3ee;
+  --color-cream-light: #fbfaf7;
+  --color-cream-studio: #f4f2ed;
+  --color-taupe: #eae6df;
+  --color-card: #ece8e1;
+
+  --color-espresso: #1e1c1a;
+  --color-espresso-light: #3a3632;
+  --color-warmgray: #6e6862;
+  --color-muted: #8f8880;
+  --color-hairline: #dcd6cd;
+  --color-latte: #b88a5e;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --tracking-editorial: 0.22em;
+  --tracking-wide-xl: 0.3em;
+}
+
+/* ---------- BASE ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-cream);
+  color: var(--color-espresso);
+  font-family: var(--font-sans);
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-espresso);
+  color: var(--color-cream);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-espresso);
+  outline-offset: 3px;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: #cfc8be;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a9a094;
+}
+
+/* ---------- SHARED PIECES ---------- */
+/* kept inside @layer components so Tailwind utilities (hidden, md:inline-flex...) can still override them */
+@layer components {
+
+/* small uppercase label above headings */
+.eyebrow {
+  font-size: 10.5px;
+  font-weight: 500;
+  letter-spacing: var(--tracking-editorial);
+  text-transform: uppercase;
+  color: var(--color-warmgray);
+}
+
+/* section heading: light serif, uppercase, wide tracking */
+.display {
+  font-family: var(--font-serif);
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 1.06;
+  color: var(--color-espresso);
+}
+
+/* pill buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 14px 28px;
+  border-radius: 9999px;
+  border: 1px solid rgba(30, 28, 26, 0.55);
+  background: transparent;
+  color: var(--color-espresso);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease,
+    transform 0.3s ease;
+}
+.btn:hover {
+  background: var(--color-espresso);
+  border-color: var(--color-espresso);
+  color: var(--color-cream);
+}
+.btn-solid {
+  background: var(--color-espresso);
+  border-color: var(--color-espresso);
+  color: var(--color-cream);
+}
+.btn-solid:hover {
+  background: transparent;
+  color: var(--color-espresso);
+}
+
+/* buttons on the dark contact / footer block */
+.btn-light {
+  border-color: rgba(245, 243, 238, 0.45);
+  color: var(--color-cream);
+}
+.btn-light:hover {
+  background: var(--color-cream);
+  border-color: var(--color-cream);
+  color: var(--color-espresso);
+}
+.btn-light-solid {
+  background: var(--color-cream);
+  border-color: var(--color-cream);
+  color: var(--color-espresso);
+}
+.btn-light-solid:hover {
+  background: transparent;
+  color: var(--color-cream);
+}
+
+.btn .arrow {
+  transition: transform 0.3s ease;
+}
+.btn:hover .arrow {
+  transform: translateX(4px);
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
 }
